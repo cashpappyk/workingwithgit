@@ -1,0 +1,21 @@
+﻿{
+  "Metadata": {
+    "Id": "a52b329b-4220-40bf-8264-3ace8b45a899",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "NewForm"
+  },
+  "Data": {
+    "components": [
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}
